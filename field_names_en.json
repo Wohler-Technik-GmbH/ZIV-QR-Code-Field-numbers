@@ -709,7 +709,7 @@
       },
       "241": {
         "datatype": "N",
-        "description": "Duration of the individual measurement according to the 44th Federal Immission Control Ordinance in seconds",
+        "description": "Duration of the individual measurement according to the 44th Federal Immission Control Ordinance",
         "unit": "s"
       },
       "242": {
@@ -872,7 +872,7 @@
       },
       "241": {
         "datatype": "N",
-        "description": "Measurement duration in seconds",
+        "description": "Measurement duration",
         "unit": "s"
       },
       "50": {
@@ -1000,7 +1000,7 @@
       },
       "241": {
         "datatype": "N",
-        "description": "Measurement duration in seconds",
+        "description": "Measurement duration",
         "unit": "s"
       },
       "171": {
@@ -1533,7 +1533,7 @@
       },
       "453": {
         "datatype": "N",
-        "description": "Preset test duration in seconds",
+        "description": "Preset test duration",
         "unit": "s"
       },
       "454": {
@@ -1656,7 +1656,7 @@
       },
       "480": {
         "datatype": "N",
-        "description": "Stabilization or settling duration in seconds",
+        "description": "Stabilization or settling duration",
         "unit": "s"
       },
       "481": {
@@ -1721,7 +1721,7 @@
       },
       "241": {
         "datatype": "N",
-        "description": "Measurement duration in seconds",
+        "description": "Measurement duration",
         "unit": "s"
       },
       "493": {
