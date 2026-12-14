@@ -147,6 +147,36 @@
     },
     "54": {
       "description": "Dichtheitsprüfung an Abgasleitungen"
+    },
+    "100": {
+      "description": "QR_FLOW_VELOCITY_TYPE"
+    },
+    "101": {
+      "description": "QR_FLOW_VELOCITY_AVERAGE_TYPE"
+    },
+    "102": {
+      "description": "QR_FLOW_K_VALUE_TYPE"
+    },
+    "103": {
+      "description": "QR_FLOW_PITOT_TYPE"
+    },
+    "104": {
+      "description": "QR_FLOW_GRID_TYPE"
+    },
+    "105": {
+      "description": "QR_VENTILATION_INSPECTION_TYPE"
+    },
+    "106": {
+      "description": "QR_U_VALUE_TYPE"
+    },
+    "107": {
+      "description": "QR_EFFECTIVITY_TYPE"
+    },
+    "108": {
+      "description": "QR_DEW_POINT_TYPE"
+    },
+    "109": {
+      "description": "QR_HEAT_RECOVERY_TYPE"
     }
   },
   "section_data": {
@@ -1827,6 +1857,342 @@
       "500": {
         "datatype": "Z",
         "description": "Kältemittel"
+      }
+    },
+    "100": {
+      "600": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_VELOCITY"
+      },
+      "601": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_VELOCITY_UNIT"
+      },
+      "602": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_TEMPERATURE"
+      },
+      "605": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_PRESSURE"
+      },
+      "606": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_PRESSURE_UNIT"
+      },
+      "607": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_AMBIENT_PRESSURE"
+      },
+      "608": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_AMBIENT_PRESSURE_UNIT"
+      },
+      "609": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_VOLUME_FLOW"
+      },
+      "610": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_VOLUME_FLOW_UNIT"
+      },
+      "611": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_AREA"
+      },
+      "632": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_DEVICE"
+      },
+      "635": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_TEMPERATURE_UNIT"
+      }
+    },
+    "101": {
+      "600": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_VELOCITY"
+      },
+      "601": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_VELOCITY_UNIT"
+      },
+      "602": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_TEMPERATURE"
+      },
+      "605": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_PRESSURE"
+      },
+      "606": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_PRESSURE_UNIT"
+      },
+      "607": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_AMBIENT_PRESSURE"
+      },
+      "608": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_AMBIENT_PRESSURE_UNIT"
+      },
+      "609": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_VOLUME_FLOW"
+      },
+      "610": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_VOLUME_FLOW_UNIT"
+      },
+      "611": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_AREA"
+      },
+      "632": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_DEVICE"
+      },
+      "635": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_TEMPERATURE_UNIT"
+      }
+    },
+    "102": {
+      "602": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_TEMPERATURE"
+      },
+      "605": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_PRESSURE"
+      },
+      "606": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_PRESSURE_UNIT"
+      },
+      "607": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_AMBIENT_PRESSURE"
+      },
+      "608": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_AMBIENT_PRESSURE_UNIT"
+      },
+      "609": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_VOLUME_FLOW"
+      },
+      "610": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_VOLUME_FLOW_UNIT"
+      },
+      "612": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_PARAMETER"
+      },
+      "635": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_TEMPERATURE_UNIT"
+      }
+    },
+    "103": {
+      "602": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_TEMPERATURE"
+      },
+      "605": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_PRESSURE"
+      },
+      "606": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_PRESSURE_UNIT"
+      },
+      "607": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_AMBIENT_PRESSURE"
+      },
+      "608": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_AMBIENT_PRESSURE_UNIT"
+      },
+      "609": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_VOLUME_FLOW"
+      },
+      "610": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_VOLUME_FLOW_UNIT"
+      },
+      "611": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_AREA"
+      },
+      "612": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_PARAMETER"
+      },
+      "635": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_TEMPERATURE_UNIT"
+      }
+    },
+    "104": {
+      "600": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_VELOCITY"
+      },
+      "601": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_VELOCITY_UNIT"
+      },
+      "611": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_AREA"
+      },
+      "616": {
+        "datatype": "N",
+        "description": "QR_FN_AIRFLOW_GRID_COUNT"
+      }
+    },
+    "105": {
+      "600": {
+        "datatype": "N",
+        "description": "QR_FN_VENTILATION_INSPECTION_RESULT"
+      },
+      "605": {
+        "datatype": "N",
+        "description": "QR_FN_VENTILATION_INSPECTION_PRESSURE"
+      },
+      "606": {
+        "datatype": "N",
+        "description": "QR_FN_VENTILATION_INSPECTION_PRESSURE_UNIT"
+      },
+      "624": {
+        "datatype": "N",
+        "description": "QR_FN_VENTILATION_INSPECTION_TEMPERATURE_EFFICIENCY"
+      },
+      "625": {
+        "datatype": "N",
+        "description": "QR_FN_VENTILATION_INSPECTION_POWER"
+      },
+      "626": {
+        "datatype": "N",
+        "description": "QR_FN_VENTILATION_INSPECTION_NORMAL_FLOW"
+      }
+    },
+    "106": {
+      "600": {
+        "datatype": "N",
+        "description": "QR_FN_TEMPERATURE_MEAS_RESULT"
+      },
+      "602": {
+        "datatype": "N",
+        "description": "QR_FN_TEMPERATURE_MEAS_TEMPERATURE_WALL_TEMPERATURE"
+      },
+      "603": {
+        "datatype": "N",
+        "description": "QR_FN_TEMPERATURE_MEAS_AIR_TEMPERATURE"
+      },
+      "604": {
+        "datatype": "N",
+        "description": "QR_FN_TEMPERATURE_MEAS_OUTDOOR_TEMPERATURE"
+      }
+    },
+    "107": {
+      "600": {
+        "datatype": "N",
+        "description": "QR_FN_TEMPERATURE_MEAS_RESULT"
+      },
+      "602": {
+        "datatype": "N",
+        "description": "QR_FN_TEMPERATURE_MEAS_TEMPERATURE_WALL_TEMPERATURE"
+      },
+      "603": {
+        "datatype": "N",
+        "description": "QR_FN_TEMPERATURE_MEAS_AIR_TEMPERATURE"
+      },
+      "604": {
+        "datatype": "N",
+        "description": "QR_FN_TEMPERATURE_MEAS_OUTDOOR_TEMPERATURE"
+      },
+      "613": {
+        "datatype": "N",
+        "description": "QR_FN_EFFECTIVITY_METHOD"
+      }
+    },
+    "108": {
+      "600": {
+        "datatype": "N",
+        "description": "QR_FN_DEW_POINT_RESULT"
+      },
+      "602": {
+        "datatype": "N",
+        "description": "QR_FN_DEW_POINT_AIR_TEMPERATURE"
+      },
+      "603": {
+        "datatype": "N",
+        "description": "QR_FN_DEW_POINT_WALL_TEMPERATURE"
+      },
+      "614": {
+        "datatype": "N",
+        "description": "QR_FN_DEW_POINT_HUMIDITY"
+      },
+      "615": {
+        "datatype": "N",
+        "description": "QR_FN_DEW_POINT_RISK"
+      }
+    },
+    "109": {
+      "600": {
+        "datatype": "N",
+        "description": "QR_FN_HEAT_RECOVERY_RESULT"
+      },
+      "602": {
+        "datatype": "N",
+        "description": "QR_FN_HEAT_RECOVERY_OUTDOOR_TEMPERATURE"
+      },
+      "603": {
+        "datatype": "N",
+        "description": "QR_FN_HEAT_RECOVERY_SUPPLY_TEMPERATURE"
+      },
+      "604": {
+        "datatype": "N",
+        "description": "QR_FN_HEAT_RECOVERY_EXHAUST_TEMPERATURE"
+      },
+      "607": {
+        "datatype": "N",
+        "description": "QR_FN_HEAT_RECOVERY_AMBIENT_PRESSURE"
+      },
+      "618": {
+        "datatype": "N",
+        "description": "QR_FN_HEAT_RECOVERY_OUTDOOR_HUMIDITY"
+      },
+      "619": {
+        "datatype": "N",
+        "description": "QR_FN_HEAT_RECOVERY_SUPPLY_HUMIDITY"
+      },
+      "620": {
+        "datatype": "N",
+        "description": "QR_FN_HEAT_RECOVERY_EXHAUST_HUMIDITY"
+      },
+      "621": {
+        "datatype": "N",
+        "description": "QR_FN_HEAT_RECOVERY_OUTDOOR_ENTHALPY"
+      },
+      "622": {
+        "datatype": "N",
+        "description": "QR_FN_HEAT_RECOVERY_SUPPLY_ENTHALPY"
+      },
+      "623": {
+        "datatype": "N",
+        "description": "QR_FN_HEAT_RECOVERY_EXHAUST_ENTHALPY"
+      },
+      "624": {
+        "datatype": "N",
+        "description": "QR_FN_HEAT_RECOVERY_TEMPERATURE_EFFICIENCY"
       }
     }
   },
