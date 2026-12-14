@@ -147,6 +147,15 @@
     },
     "54": {
       "description": "Leak test flue gas ducts"
+    },
+    "100": {
+      "description": "Ventilation measurement"
+    },
+    "101": {
+      "description": "Building diagnostics measurement"
+    },
+    "102": {
+      "description": "Air heat exchanger"
     }
   },
   "section_data": {
@@ -1827,6 +1836,164 @@
       "500": {
         "datatype": "Z",
         "description": "Refrigerant"
+      }
+    },
+    "100": {
+      "23": {
+        "datatype": "D",
+        "description": "Measurement date"
+      },
+      "600": {
+        "datatype": "N",
+        "description": "flow velocity"
+      },
+      "601": {
+        "datatype": "N",
+        "description": "flow velocity unit"
+      },
+      "602": {
+        "datatype": "N",
+        "description": "temperature"
+      },
+      "603": {
+        "datatype": "N",
+        "description": "temperature unit"
+      },
+      "604": {
+        "datatype": "N",
+        "description": "pressure"
+      },
+      "605": {
+        "datatype": "N",
+        "description": "pressure unit"
+      },
+      "606": {
+        "datatype": "N",
+        "description": "ambient pressure"
+      },
+      "607": {
+        "datatype": "N",
+        "description": "ambient pressure unit"
+      },
+      "608": {
+        "datatype": "N",
+        "description": "volume flow"
+      },
+      "609": {
+        "datatype": "N",
+        "description": "normal volumeflow"
+      },
+      "610": {
+        "datatype": "N",
+        "description": "volume flow unit"
+      },
+      "611": {
+        "datatype": "N",
+        "description": "area"
+      },
+      "612": {
+        "datatype": "N",
+        "description": "measuring device"
+      },
+      "613": {
+        "datatype": "N",
+        "description": "number of grid array elements"
+      },
+      "614": {
+        "datatype": "N",
+        "description": "pitot factor"
+      },
+      "615": {
+        "datatype": "N",
+        "description": "k-value"
+      },
+      "616": {
+        "datatype": "N",
+        "description": "parameter"
+      },
+      "617": {
+        "datatype": "N",
+        "description": "result"
+      }
+    },
+    "101": {
+      "23": {
+        "datatype": "D",
+        "description": "Measurement date"
+      },
+      "600": {
+        "datatype": "N",
+        "description": "u value"
+      },
+      "601": {
+        "datatype": "N",
+        "description": "dew point"
+      },
+      "602": {
+        "datatype": "N",
+        "description": "wall temperature"
+      },
+      "603": {
+        "datatype": "N",
+        "description": "air temperature"
+      },
+      "604": {
+        "datatype": "N",
+        "description": "outdoor temperature"
+      }
+    },
+    "102": {
+      "23": {
+        "datatype": "D",
+        "description": "Measurement date"
+      },
+      "613": {
+        "datatype": "N",
+        "description": "effectiveness method"
+      },
+      "614": {
+        "datatype": "N",
+        "description": "result"
+      },
+      "615": {
+        "datatype": "N",
+        "description": "outdoor temperature"
+      },
+      "616": {
+        "datatype": "N",
+        "description": "supply temperature"
+      },
+      "617": {
+        "datatype": "N",
+        "description": "exhaust temperature"
+      },
+      "618": {
+        "datatype": "N",
+        "description": "ambient pressure"
+      },
+      "621": {
+        "datatype": "N",
+        "description": "outdoor enthalpy"
+      },
+      "623": {
+        "datatype": "N",
+        "description": "supply enthalpy"
+      },
+      "624": {
+        "datatype": "N",
+        "description": "exhaust enthalpy"
+      },
+      "625": {
+        "datatype": "N",
+        "description": "temperature efficiency"
+      },
+      "626": {
+        "datatype": "N",
+        "description": "enthalpy efficiency"
+      },
+      "627": {
+        "datatype": "N",
+        "description": "power"
       }
     }
   },
