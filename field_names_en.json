@@ -152,10 +152,40 @@
       "description": "Ventilation measurement"
     },
     "101": {
-      "description": "Building diagnostics measurement"
+      "description": "Flow velocity measurement with probe"
     },
     "102": {
+      "description": "Flow velocity measurement with Vane anemometer"
+    },
+    "103": {
+      "description": "Air flow measurement with K-factor"
+    },
+    "104": {
+      "description": "Air flow measurement with pitot tube"
+    },
+    "105": {
+      "description": "Air flow measurement with grid measurement"
+    },
+    "106": {
+      "description": "Building diagnostics measurement"
+    },
+    "107": {
+      "description": "U-value measurement"
+    },
+    "108": {
+      "description": "Dew point measurement"
+    },
+    "109": {
       "description": "Air heat exchanger"
+    },
+    "110": {
+      "description": "RLT inspection"
+    },
+    "111": {
+      "description": "Temperature efficiency measurement"
+    },
+    "112": {
+      "description": "Enthalpy efficiency measurement"
     }
   },
   "section_data": {
@@ -1916,7 +1946,7 @@
         "description": "result"
       }
     },
-    "101": {
+    "106": {
       "23": {
         "datatype": "D",
         "description": "Measurement date"
@@ -1940,9 +1970,13 @@
       "604": {
         "datatype": "N",
         "description": "outdoor temperature"
+      },
+      "605": {
+        "datatype": "N",
+        "description": "humidity"
       }
     },
-    "102": {
+    "110": {
       "23": {
         "datatype": "D",
         "description": "Measurement date"
@@ -1985,13 +2019,21 @@
       },
       "625": {
         "datatype": "N",
-        "description": "temperature efficiency"
+        "description": "outdoor air flow"
       },
       "626": {
         "datatype": "N",
-        "description": "enthalpy efficiency"
+        "description": "supply air flow"
       },
       "627": {
+        "datatype": "N",
+        "description": "temperature efficiency"
+      },
+      "628": {
+        "datatype": "N",
+        "description": "enthalpy efficiency"
+      },
+      "629": {
         "datatype": "N",
         "description": "power"
       }
